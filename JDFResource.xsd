@@ -7859,7 +7859,7 @@
     <xs:attribute name="ColorName" type="jdftyp:string" use="optional" />
     <xs:attribute name="Family" type="jdftyp:NMTOKEN" use="optional" />
     <xs:attribute name="InkName" type="jdftyp:string" use="optional" />
-    <xs:attribute name="SpecialInk" type="jdftyp:NMTOKEN" use="optional" />
+    <xs:attribute name="SpecialInk" type="jdftyp:NMTOKENS" use="optional" />
     <xs:attribute name="SpecificYield" type="jdftyp:double" use="optional" />
   </xs:attributeGroup>
   <xs:attributeGroup name="InkAttribs_u">
